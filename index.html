@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة لغتي - لتعلم الفصحى</title>
+    <style>
+        /* تنسيقات الألوان والهوية */
+        :root {
+            --primary-color: #2c5f2d; /* أخضر ملكي يعبر عن الأصالة */
+            --secondary-color: #97714b; /* لون ترابي يشبه المخطوطات القديمة */
+            --bg-color: #fcfaf5;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+        }
+
+        /* شريط التنقل */
+        nav {
+            background-color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* القسم الرئيسي */
+        .hero {
+            background: linear-gradient(rgba(44, 95, 45, 0.8), rgba(44, 95, 45, 0.8)), 
+                        url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.3rem; max-width: 700px; margin: auto; opacity: 0.9; }
+
+        /* الأقسام التعليمية */
+        .container {
+            max-width: 1100px;
+            margin: -50px auto 40px;
+            padding: 0 20px;
+        }
+
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s transform;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .course-card:hover { transform: translateY(-10px); }
+        .course-card h3 { color: var(--primary-color); font-size: 1.5rem; }
+        
+        .icon { font-size: 40px; margin-bottom: 15px; display: block; }
+
+        /* نص "حكمة اليوم" */
+        .wisdom-box {
+            background: #fff;
+            border-right: 5px solid var(--primary-color);
+            padding: 20px;
+            margin: 40px 0;
+            font-style: italic;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.03);
+        }
+
+        /* زر التفاعل */
+        .btn-start {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">منصة لغتي التعليمية</div>
+        <div>
+            <span>مشروع الطالب: [اسمك]</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>لغة الضاد.. فخر الأجداد</h1>
+        <p>مرحباً بكم في منصتنا المتواضعة لتعلم مهارات اللغة العربية الفصحى بأسلوب عصري ومبسط.</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="sections-grid">
+            <!-- القسم الأول: النحو -->
+            <div class="course-card">
+                <span class="icon">📜</span>
+                <h3>قواعد النحو</h3>
+                <p>تعلم أصول الإعراب، المبتدأ والخبر، والأفعال بطريقة تفاعلية سهلة.</p>
+                <a href="#" class="btn-start">ابدأ الدرس</a>
+            </div>
+
+            <!-- القسم الثاني: البلاغة -->
+            <div class="course-card">
+                <span class="icon">✨</span>
+                <h3>البلاغة والبيان</h3>
+                <p>اكتشف جماليات التشبيه والاستعارة وكيف تصبح فصيح اللسان.</p>
+                <a href="#" class="btn-start">اكتشف الجمال</a>
+            </div>
+
+            <!-- القسم الثالث: المفردات -->
+            <div class="course-card">
+                <span class="icon">📖</span>
+                <h3>قاموس الفصحى</h3>
+                <p>إثراء الرصيد اللغوي من خلال مرادفات وأضداد الكلمات العربية الأصيلة.</p>
+                <a href="#" class="btn-start">وسع قاموسك</a>
+            </div>
+        </div>
+
+        <div class="wisdom-box">
+            <strong>حكمة اليوم:</strong> "تعلّموا العربية؛ فإنها من دينكم، وتعلّموا الفرائض؛ فإنها من دينكم." - عمر بن الخطاب رضي الله عنه.
+        </div>
+
+        <div style="background: white; padding: 40px; border-radius: 15px; text-align: center;">
+            <h2>عن المشروع الدراسي</h2>
+            <p>هذا الموقع تم تصميمه كنموذج تعليمي لمادة [اسم المادة] تحت إشراف الأستاذ [اسم الأستاذ]. يهدف الموقع إلى تشجيع الطلاب على استخدام التقنية في الحفاظ على لغتنا الأم.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>تم التطوير بواسطة الطالب [اسمك] &copy; 2026</p>
+        <p>لأغراض العرض الدراسي فقط</p>
+    </footer>
+
+</body>
+</html>
